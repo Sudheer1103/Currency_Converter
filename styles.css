@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #C9DDFF;
+}
+.container{
+    background-color: whitesmoke;
+    padding: 2rem;
+    border-radius: 1rem;
+    height: 50vh;
+    width: 45vh;
+}
+form{
+    margin: 2rem 0 1 rem 0;
+}
+form select,button,input{
+ width: 100%;
+ border: none;
+ outline: none;
+ border-radius: 0.75rem;
+
+}
+form input{
+    border: 1px solid lightgray;
+    font-size: 1rem;
+    height: 3rem;
+    padding-left: 0.5rem;
+}
+.dropdown{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+
+}
+.dropdown i{
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+.select-container img{
+    max-width: 2rem;
+
+}
+.select-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 6rem;
+    border-radius: 0.5rem;
+    border: 1px solid lightgray;
+}
+.select-container select{
+        font-size: 1rem;
+        width: auto;
+}
+
+.msg {
+  margin: 2rem auto;         /* centers the box itself */
+  text-align: center;        /* centers the text inside */
+  font-size: 1.3rem;
+  font-weight: 700;
+  
+  
+  padding: 0.8rem 1.2rem;
+  border-radius: 0.75rem;
+  display: block;            /* full-width element */
+  width: fit-content;        /* shrink box around text */
+  box-shadow: 0 4px 10px rgba(141, 29, 120, 0.2);
+}
+
+
+
+form button{
+    height: 3rem;
+    background-color: #8d1d78;
+    color: white;
+    font-size: 1.15rem;
+    cursor: pointer;
+}
+
